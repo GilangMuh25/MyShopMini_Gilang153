@@ -1,0 +1,47 @@
+name: myshopmini_gilang153
+description: A Flutter Web project for UTS Mobile Programming - MyShop Mini
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  intl: ^0.18.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/minuman.jpg
+    - assets/images/elektronik.jpg
+    - assets/images/makanan.jpg
+    - assets/images/shop.png
+    - assets/images/bakso.jpg
+    - assets/images/mie.jpg
+    - assets/images/pizza.jpg
+    - assets/images/esteh.jpg
+    - assets/images/airmineral.jpg
+    - assets/images/susu.jpg
+    - assets/images/mouse.jpg
+    - assets/images/keyboard.jpg
+    - assets/images/monitor.jpg
+    - assets/images/fashion.jpg
+    - assets/images/toys.jpg
+    - assets/images/kemeja.jpg
+    - assets/images/jeans.jpg
+    - assets/images/hoodie.jpg
+    - assets/images/robot.jpg
+    - assets/images/puzzle.jpg
+    - assets/images/mobil.jpg
+    - assets/data/
