@@ -4,7 +4,7 @@ class Product {
   final double price;
   final String categoryId;
   final int iconCodePoint;
-  final String imagePath; // ✅ tambahkan ini
+  final String imagePath; 
 
   Product({
     required this.id,
@@ -12,6 +12,6 @@ class Product {
     required this.price,
     required this.categoryId,
     required this.iconCodePoint,
-    required this.imagePath, // ✅ tambahkan ini juga
+    required this.imagePath, 
   });
 }

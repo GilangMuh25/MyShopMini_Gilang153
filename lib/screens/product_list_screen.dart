@@ -1,68 +1,7 @@
-// import 'package:flutter/material.dart';
-// import '../models/category.dart';
-// import '../data/mock_data.dart';
-// import '../widgets/product_card.dart';
-// import 'product_detail_screen.dart';
-// import '../models/product.dart';
-
-// class ProductListScreen extends StatelessWidget {
-//   final Category selectedCategory;
-
-//   const ProductListScreen({super.key, required this.selectedCategory});
-
-//   @override
-//   Widget build(BuildContext context) {
-//     final List<Product> products = mockProducts
-//         .where((p) => p.categoryId == selectedCategory.id)
-//         .toList();
-
-//     int crossAxisCount = MediaQuery.of(context).size.width > 900 ? 4 : 2;
-
-//     return Scaffold(
-//       appBar: AppBar(title: Text(selectedCategory.name)),
-//       body: Padding(
-//         padding: const EdgeInsets.all(20),
-//         child: Column(
-//           children: [
-//             Text('Produk ${selectedCategory.name}', style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
-//             const SizedBox(height: 20),
-//             Expanded(
-//               child: GridView.builder(
-//                 itemCount: products.length,
-//                 gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-//                   crossAxisCount: crossAxisCount,
-//                   crossAxisSpacing: 16,
-//                   mainAxisSpacing: 16,
-//                   childAspectRatio: 0.85,
-//                 ),
-//                 itemBuilder: (context, index) {
-//                   final product = products[index];
-//                   return ProductCard(
-//                     product: product,
-//                     onTap: () {
-//                       Navigator.push(
-//                         context,
-//                         MaterialPageRoute(
-//                           builder: (_) => ProductDetailScreen(product: product),
-//                         ),
-//                       );
-//                     },
-//                   );
-//                 },
-//               ),
-//             ),
-//           ],
-//         ),
-//       ),
-//     );
-//   }
-// }
-
 import 'package:flutter/material.dart';
 import '../models/category.dart';
 import '../data/mock_data.dart';
 import '../utils/format_utils.dart';
-import '../widgets/product_card.dart';
 import '../screens/product_detail_screen.dart';
 
 class ProductListScreen extends StatelessWidget {

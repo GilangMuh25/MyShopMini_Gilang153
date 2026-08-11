@@ -50,7 +50,7 @@ class ProductCard extends StatelessWidget {
               const SizedBox(height: 8),
               Text(
                 formatCurrency(product.price),
-                style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.black87),
+                style: const TextStyle(fontSize: 14, fontWeight: FontWeight.bold, color: Colors.black87),
               ),
             ],
           ),
